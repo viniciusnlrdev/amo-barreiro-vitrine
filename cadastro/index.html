@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Criar conta · Amo Barreiro</title>
+  <meta name="description" content="Amo Barreiro: um movimento para transformar o Barreiro.">
+  <meta name="theme-color" content="#d0382f">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:site_name" content="Amo Barreiro">
+  <meta property="og:title" content="Criar conta">
+  <meta property="og:description" content="O futuro do Barreiro se constrói hoje.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="robots" content="noindex">  <link rel="icon" type="image/png" sizes="32x32" href="../static/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="../static/images/apple-touch-icon.png">
+  <link rel="preload" href="../static/fonts/montserrat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../static/css/site.css">
+  <script src="../static/js/site.js" defer></script>
+  <link rel="stylesheet" href="../static/demo/demo.css">
+  <script src="../static/demo/demo.js" defer></script>
+</head>
+<body class="page-auth">
+  <div class="demo-banner"><strong>Versão de demonstração.</strong> Navegue à vontade: os formulários não enviam dados.</div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="site-header__inner container">
+    <a class="site-header__brand" href="../index.html" aria-label="Amo Barreiro, página inicial">
+      <img src="../static/images/logo-red.png" alt="Amo Barreiro" width="165" height="40">
+    </a>
+    <button class="site-header__menu-button" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-toggle>
+      <span class="site-header__menu-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Abrir menu</span>
+    </button>
+    <nav class="site-nav" id="menu-principal" aria-label="Menu principal" data-menu>
+      <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="../o-movimento/index.html">O Movimento</a></li>
+          <li><a class="site-nav__link" href="../noticias/index.html">Notícias</a></li>
+          <li><a class="site-nav__link" href="../ideias/index.html">Ideias</a></li>
+          <li><a class="site-nav__link" href="../realizacoes/index.html">Realizações</a></li>
+          <li><a class="site-nav__link" href="../fundadores/index.html">Fundadores</a></li>
+      </ul>
+      <div class="site-nav__account">
+          <a class="site-nav__link site-nav__link--muted" href="../entrar/index.html">Entrar</a>
+          <a class="button button--primary button--small" href="index.html">Participar</a>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="conteudo" tabindex="-1">
+<div class="auth-layout">
+  <section class="auth-layout__brand" aria-hidden="true">
+    <img src="../static/images/logo-white.png" alt="" width="320" height="77">
+    <p>Um movimento construído por todos, para transformar o Barreiro juntos.</p>
+  </section>
+  <section class="auth-layout__form">
+    <h1 class="display-title">Criar conta</h1>
+    <p class="lead">Com a conta você envia ideias, apoia propostas e comenta as notícias.</p>
+    <form data-demo-redirect="../minha-conta/index.html" class="form-card" method="post" action="#" novalidate>
+      
+        <div class="field">
+    <label class="field__label" for="campo-displayName">Nome (aparece nas suas ideias e comentários)</label>
+    <input class="field__input" id="campo-displayName" name="displayName" type="text" value="" autocomplete="name"
+ required maxlength="80" minlength="2">
+    
+  </div>
+
+        <div class="field">
+    <label class="field__label" for="campo-email">E-mail</label>
+<p class="field__hint" id="email-dica">Seu e-mail nunca é exibido publicamente.</p>    <input class="field__input" id="campo-email" name="email" type="email" value="" autocomplete="email"
+ required maxlength="254" aria-describedby="email-dica">
+    
+  </div>
+
+        <div class="field">
+    <label class="field__label" for="campo-password">Senha</label>
+<p class="field__hint" id="password-dica">Mínimo de 12 caracteres. Uma frase fácil de lembrar funciona muito bem.</p>    <input class="field__input" id="campo-password" name="password" type="password" value="" autocomplete="new-password"
+ required maxlength="128" minlength="12" aria-describedby="password-dica">
+    
+  </div>
+
+        <div class="field">
+    <label class="field__label" for="campo-passwordConfirmation">Repita a senha</label>
+    <input class="field__input" id="campo-passwordConfirmation" name="passwordConfirmation" type="password" value="" autocomplete="new-password"
+ required maxlength="128">
+    
+  </div>
+
+      <div class="field field--checkbox">
+        <input id="campo-privacyPolicyConsent" type="checkbox" name="privacyPolicyConsent" value="aceito" required
+>
+        <label for="campo-privacyPolicyConsent">Li e aceito a <a href="../privacidade/index.html" target="_blank" rel="noopener">Política de Privacidade</a>.</label>
+        
+      </div>
+      <button class="button button--primary button--block" type="submit">Criar conta</button>
+    </form>
+    <p class="auth-layout__switch">Já tem conta? <a href="../entrar/index.html">Entrar</a>.</p>
+  </section>
+</div>
+  </main>
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <img src="../static/images/logo-white.png" alt="Amo Barreiro" width="200" height="48" loading="lazy">
+      <p class="site-footer__tagline">O futuro do Barreiro se constrói hoje.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Rodapé">
+      <ul>
+        <li><a href="../o-movimento/index.html">O Movimento</a></li>
+        <li><a href="../noticias/index.html">Boas notícias</a></li>
+        <li><a href="../ideias/index.html">Ideias</a></li>
+        <li><a href="../realizacoes/index.html">Realizações</a></li>
+        <li><a href="../fundadores/index.html">Fundadores</a></li>
+        <li><a href="../privacidade/index.html">Privacidade</a></li>
+      </ul>
+    </nav>
+    <div class="site-footer__social">
+      <p>Acompanhe no Instagram</p>
+      <a class="button button--light" href="https://www.instagram.com/amo.barreiro/" rel="noopener noreferrer" target="_blank">@amo.barreiro</a>
+    </div>
+  </div>
+  <p class="site-footer__legal container">© 2026 Amo Barreiro. Um movimento construído por todos, para transformar o Barreiro juntos.</p>
+</footer>
+</body>
+</html>

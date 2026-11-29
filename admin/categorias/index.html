@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Categorias · Amo Barreiro</title>
+  <meta name="description" content="Amo Barreiro: um movimento para transformar o Barreiro.">
+  <meta name="theme-color" content="#d0382f">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:site_name" content="Amo Barreiro">
+  <meta property="og:title" content="Categorias">
+  <meta property="og:description" content="O futuro do Barreiro se constrói hoje.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="robots" content="noindex, nofollow">  <link rel="icon" type="image/png" sizes="32x32" href="../../static/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../static/images/apple-touch-icon.png">
+  <link rel="preload" href="../../static/fonts/montserrat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../static/css/site.css">
+  <script src="../../static/js/site.js" defer></script>
+  <link rel="stylesheet" href="../../static/demo/demo.css">
+  <script src="../../static/demo/demo.js" defer></script>
+</head>
+<body class="page-admin">
+  <div class="demo-banner"><strong>Versão de demonstração.</strong> Navegue à vontade: os formulários não enviam dados.</div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="site-header__inner container">
+    <a class="site-header__brand" href="../../index.html" aria-label="Amo Barreiro, página inicial">
+      <img src="../../static/images/logo-red.png" alt="Amo Barreiro" width="165" height="40">
+    </a>
+    <button class="site-header__menu-button" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-toggle>
+      <span class="site-header__menu-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Abrir menu</span>
+    </button>
+    <nav class="site-nav" id="menu-principal" aria-label="Menu principal" data-menu>
+      <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="../../o-movimento/index.html">O Movimento</a></li>
+          <li><a class="site-nav__link" href="../../noticias/index.html">Notícias</a></li>
+          <li><a class="site-nav__link" href="../../ideias/index.html">Ideias</a></li>
+          <li><a class="site-nav__link" href="../../realizacoes/index.html">Realizações</a></li>
+          <li><a class="site-nav__link" href="../../fundadores/index.html">Fundadores</a></li>
+      </ul>
+      <div class="site-nav__account">
+            <a class="site-nav__link site-nav__link--muted" href="../index.html">Painel</a>
+          <a class="site-nav__link site-nav__link--muted" href="../../minha-conta/index.html">Minha conta</a>
+          <form data-demo-redirect="../../index.html" method="post" action="#" class="inline-form">
+            
+            <button type="submit" class="button button--ghost button--small">Sair</button>
+          </form>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="conteudo" tabindex="-1">
+<div class="admin-layout container">
+  <nav class="admin-nav" aria-label="Administração">
+    <ul>
+        <li><a href="../index.html">Painel</a></li>
+        <li><a href="../noticias/index.html">Notícias</a></li>
+        <li><a href="index.html">Categorias</a></li>
+        <li><a href="../ideias/index.html">Ideias</a></li>
+        <li><a href="../comentarios/index.html">Comentários</a></li>
+        <li><a href="../paginas/index.html">Páginas</a></li>
+    </ul>
+  </nav>
+  <div class="admin-content">
+<h1 class="admin-title">Categorias</h1>
+<form class="form-card form-inline" method="post" action="#">
+  
+  <label class="field__label" for="nova-categoria">Nova categoria</label>
+  <input class="field__input" id="nova-categoria" name="name" required minlength="2" maxlength="60">
+  <button class="button button--primary" type="submit">Adicionar</button>
+</form>
+<div class="table-wrapper">
+  <table class="data-table">
+    <thead><tr><th scope="col">Nome</th><th scope="col">Notícias</th><th scope="col"><span class="visually-hidden">Ações</span></th></tr></thead>
+    <tbody>
+        <tr>
+          <td>
+            <form method="post" action="#" class="form-inline">
+              
+              <label class="visually-hidden" for="categoria-fbeb7540-fd38-4ba1-afd2-466d39a718b7">Nome da categoria</label>
+              <input class="field__input" id="categoria-fbeb7540-fd38-4ba1-afd2-466d39a718b7" name="name" value="Comércio" required minlength="2" maxlength="60">
+              <button class="button button--ghost button--small" type="submit">Renomear</button>
+            </form>
+          </td>
+          <td>2</td>
+          <td class="data-table__actions">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <form method="post" action="#" class="form-inline">
+              
+              <label class="visually-hidden" for="categoria-b627f996-3ce1-4fe4-a3d9-5105cf84e28c">Nome da categoria</label>
+              <input class="field__input" id="categoria-b627f996-3ce1-4fe4-a3d9-5105cf84e28c" name="name" value="Cultura" required minlength="2" maxlength="60">
+              <button class="button button--ghost button--small" type="submit">Renomear</button>
+            </form>
+          </td>
+          <td>0</td>
+          <td class="data-table__actions">
+              <form method="post" action="#" class="inline-form" data-confirm="Excluir a categoria “Cultura”?">
+                
+                <button class="button button--danger button--small" type="submit">Excluir</button>
+              </form>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <form method="post" action="#" class="form-inline">
+              
+              <label class="visually-hidden" for="categoria-c3b3472d-6874-43ca-85a3-4395d0e90d94">Nome da categoria</label>
+              <input class="field__input" id="categoria-c3b3472d-6874-43ca-85a3-4395d0e90d94" name="name" value="Educação" required minlength="2" maxlength="60">
+              <button class="button button--ghost button--small" type="submit">Renomear</button>
+            </form>
+          </td>
+          <td>1</td>
+          <td class="data-table__actions">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <form method="post" action="#" class="form-inline">
+              
+              <label class="visually-hidden" for="categoria-b0a17953-8223-45d4-b359-be70b7f461a5">Nome da categoria</label>
+              <input class="field__input" id="categoria-b0a17953-8223-45d4-b359-be70b7f461a5" name="name" value="Gastronomia" required minlength="2" maxlength="60">
+              <button class="button button--ghost button--small" type="submit">Renomear</button>
+            </form>
+          </td>
+          <td>1</td>
+          <td class="data-table__actions">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <form method="post" action="#" class="form-inline">
+              
+              <label class="visually-hidden" for="categoria-c35e7d08-020d-4890-bb25-92e7ea6809a3">Nome da categoria</label>
+              <input class="field__input" id="categoria-c35e7d08-020d-4890-bb25-92e7ea6809a3" name="name" value="Infraestrutura" required minlength="2" maxlength="60">
+              <button class="button button--ghost button--small" type="submit">Renomear</button>
+            </form>
+          </td>
+          <td>0</td>
+          <td class="data-table__actions">
+              <form method="post" action="#" class="inline-form" data-confirm="Excluir a categoria “Infraestrutura”?">
+                
+                <button class="button button--danger button--small" type="submit">Excluir</button>
+              </form>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <form method="post" action="#" class="form-inline">
+              
+              <label class="visually-hidden" for="categoria-8a56df20-cf1b-4799-ae66-c4840c02a65a">Nome da categoria</label>
+              <input class="field__input" id="categoria-8a56df20-cf1b-4799-ae66-c4840c02a65a" name="name" value="Lazer" required minlength="2" maxlength="60">
+              <button class="button button--ghost button--small" type="submit">Renomear</button>
+            </form>
+          </td>
+          <td>0</td>
+          <td class="data-table__actions">
+              <form method="post" action="#" class="inline-form" data-confirm="Excluir a categoria “Lazer”?">
+                
+                <button class="button button--danger button--small" type="submit">Excluir</button>
+              </form>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <form method="post" action="#" class="form-inline">
+              
+              <label class="visually-hidden" for="categoria-4256c8ad-a339-496b-ba3b-a50849c789b0">Nome da categoria</label>
+              <input class="field__input" id="categoria-4256c8ad-a339-496b-ba3b-a50849c789b0" name="name" value="Personagens" required minlength="2" maxlength="60">
+              <button class="button button--ghost button--small" type="submit">Renomear</button>
+            </form>
+          </td>
+          <td>0</td>
+          <td class="data-table__actions">
+              <form method="post" action="#" class="inline-form" data-confirm="Excluir a categoria “Personagens”?">
+                
+                <button class="button button--danger button--small" type="submit">Excluir</button>
+              </form>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <form method="post" action="#" class="form-inline">
+              
+              <label class="visually-hidden" for="categoria-9ce757cf-8c06-43b5-8ef5-70d126798b58">Nome da categoria</label>
+              <input class="field__input" id="categoria-9ce757cf-8c06-43b5-8ef5-70d126798b58" name="name" value="Projetos sociais" required minlength="2" maxlength="60">
+              <button class="button button--ghost button--small" type="submit">Renomear</button>
+            </form>
+          </td>
+          <td>0</td>
+          <td class="data-table__actions">
+              <form method="post" action="#" class="inline-form" data-confirm="Excluir a categoria “Projetos sociais”?">
+                
+                <button class="button button--danger button--small" type="submit">Excluir</button>
+              </form>
+          </td>
+        </tr>
+    </tbody>
+  </table>
+</div>
+  </div>
+</div>
+  </main>
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <img src="../../static/images/logo-white.png" alt="Amo Barreiro" width="200" height="48" loading="lazy">
+      <p class="site-footer__tagline">O futuro do Barreiro se constrói hoje.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Rodapé">
+      <ul>
+        <li><a href="../../o-movimento/index.html">O Movimento</a></li>
+        <li><a href="../../noticias/index.html">Boas notícias</a></li>
+        <li><a href="../../ideias/index.html">Ideias</a></li>
+        <li><a href="../../realizacoes/index.html">Realizações</a></li>
+        <li><a href="../../fundadores/index.html">Fundadores</a></li>
+        <li><a href="../../privacidade/index.html">Privacidade</a></li>
+      </ul>
+    </nav>
+    <div class="site-footer__social">
+      <p>Acompanhe no Instagram</p>
+      <a class="button button--light" href="https://www.instagram.com/amo.barreiro/" rel="noopener noreferrer" target="_blank">@amo.barreiro</a>
+    </div>
+  </div>
+  <p class="site-footer__legal container">© 2026 Amo Barreiro. Um movimento construído por todos, para transformar o Barreiro juntos.</p>
+</footer>
+</body>
+</html>

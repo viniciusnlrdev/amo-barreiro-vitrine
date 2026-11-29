@@ -1,0 +1,4 @@
+.demo-banner { background: #23262b; color: #fff; text-align: center; font-size: 0.85rem; padding: 0.45rem 1rem; font-family: "Poppins", system-ui, sans-serif; }
+.demo-banner strong { color: #ffb4ad; }
+.demo-toast { position: fixed; left: 50%; bottom: 1.5rem; transform: translate(-50%, 2rem); opacity: 0; pointer-events: none; background: #23262b; color: #fff; padding: 0.85rem 1.25rem; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.25); font-family: "Poppins", system-ui, sans-serif; font-size: 0.95rem; max-width: calc(100% - 2rem); text-align: center; transition: opacity .2s ease, transform .2s ease; z-index: 200; }
+.demo-toast.is-visible { opacity: 1; transform: translate(-50%, 0); }

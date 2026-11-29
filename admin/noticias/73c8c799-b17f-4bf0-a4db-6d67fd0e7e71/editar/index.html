@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Editar notícia · Amo Barreiro</title>
+  <meta name="description" content="Amo Barreiro: um movimento para transformar o Barreiro.">
+  <meta name="theme-color" content="#d0382f">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:site_name" content="Amo Barreiro">
+  <meta property="og:title" content="Editar notícia">
+  <meta property="og:description" content="O futuro do Barreiro se constrói hoje.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="robots" content="noindex, nofollow">  <link rel="icon" type="image/png" sizes="32x32" href="../../../../static/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../../../static/images/apple-touch-icon.png">
+  <link rel="preload" href="../../../../static/fonts/montserrat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../static/css/site.css">
+  <script src="../../../../static/js/site.js" defer></script>
+  <link rel="stylesheet" href="../../../../static/demo/demo.css">
+  <script src="../../../../static/demo/demo.js" defer></script>
+</head>
+<body class="page-admin">
+  <div class="demo-banner"><strong>Versão de demonstração.</strong> Navegue à vontade: os formulários não enviam dados.</div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="site-header__inner container">
+    <a class="site-header__brand" href="../../../../index.html" aria-label="Amo Barreiro, página inicial">
+      <img src="../../../../static/images/logo-red.png" alt="Amo Barreiro" width="165" height="40">
+    </a>
+    <button class="site-header__menu-button" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-toggle>
+      <span class="site-header__menu-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Abrir menu</span>
+    </button>
+    <nav class="site-nav" id="menu-principal" aria-label="Menu principal" data-menu>
+      <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="../../../../o-movimento/index.html">O Movimento</a></li>
+          <li><a class="site-nav__link" href="../../../../noticias/index.html">Notícias</a></li>
+          <li><a class="site-nav__link" href="../../../../ideias/index.html">Ideias</a></li>
+          <li><a class="site-nav__link" href="../../../../realizacoes/index.html">Realizações</a></li>
+          <li><a class="site-nav__link" href="../../../../fundadores/index.html">Fundadores</a></li>
+      </ul>
+      <div class="site-nav__account">
+            <a class="site-nav__link site-nav__link--muted" href="../../../index.html">Painel</a>
+          <a class="site-nav__link site-nav__link--muted" href="../../../../minha-conta/index.html">Minha conta</a>
+          <form data-demo-redirect="../../../../index.html" method="post" action="#" class="inline-form">
+            
+            <button type="submit" class="button button--ghost button--small">Sair</button>
+          </form>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="conteudo" tabindex="-1">
+<div class="admin-layout container">
+  <nav class="admin-nav" aria-label="Administração">
+    <ul>
+        <li><a href="../../../index.html">Painel</a></li>
+        <li><a href="../../index.html">Notícias</a></li>
+        <li><a href="../../../categorias/index.html">Categorias</a></li>
+        <li><a href="../../../ideias/index.html">Ideias</a></li>
+        <li><a href="../../../comentarios/index.html">Comentários</a></li>
+        <li><a href="../../../paginas/index.html">Páginas</a></li>
+    </ul>
+  </nav>
+  <div class="admin-content">
+<h1 class="admin-title">Editar notícia</h1>
+<p><a class="text-link" href="../../../../noticias/roteiro-gastronomico-onde-comer-bem-no-barreiro/index.html">Ver notícia publicada</a></p><form class="form-card" method="post" action="#" enctype="multipart/form-data" novalidate>
+  
+    <div class="field">
+    <label class="field__label" for="campo-title">Título</label>
+    <input class="field__input" id="campo-title" name="title" type="text" value="Roteiro gastronômico: onde comer bem no Barreiro" autocomplete="off"
+ required maxlength="160" minlength="5">
+    
+  </div>
+
+    <div class="field">
+    <label class="field__label" for="campo-summary">Resumo (aparece nos cards e no compartilhamento)</label>
+    <textarea class="field__input field__input--textarea" id="campo-summary" name="summary" rows="3"
+ required maxlength="300" minlength="20">Restaurantes, botecos e cafés que fazem do Barreiro um destino para quem gosta de comer bem.</textarea>
+    
+  </div>
+
+
+  <div class="field">
+    <label class="field__label" for="campo-categoryId">Categoria</label>
+    <select class="field__input" id="campo-categoryId" name="categoryId" required>
+      <option value="">Escolha…</option>
+        <option value="fbeb7540-fd38-4ba1-afd2-466d39a718b7">Comércio</option>
+        <option value="b627f996-3ce1-4fe4-a3d9-5105cf84e28c">Cultura</option>
+        <option value="c3b3472d-6874-43ca-85a3-4395d0e90d94">Educação</option>
+        <option value="b0a17953-8223-45d4-b359-be70b7f461a5" selected>Gastronomia</option>
+        <option value="c35e7d08-020d-4890-bb25-92e7ea6809a3">Infraestrutura</option>
+        <option value="8a56df20-cf1b-4799-ae66-c4840c02a65a">Lazer</option>
+        <option value="4256c8ad-a339-496b-ba3b-a50849c789b0">Personagens</option>
+        <option value="9ce757cf-8c06-43b5-8ef5-70d126798b58">Projetos sociais</option>
+    </select>
+    
+  </div>
+
+    <div class="field">
+    <label class="field__label" for="campo-bodyMarkdown">Texto</label>
+<p class="field__hint" id="bodyMarkdown-dica">Formatação em Markdown: ## subtítulo, **negrito**, _itálico_, - lista, [texto](https://link). HTML é ignorado por segurança.</p>    <textarea class="field__input field__input--textarea" id="campo-bodyMarkdown" name="bodyMarkdown" rows="16"
+ required maxlength="50000" minlength="20" aria-describedby="bodyMarkdown-dica">Do pão de queijo da manhã ao boteco do fim de tarde, o Barreiro tem **opções para todos os gostos**.
+
+## Para anotar
+
+- Cafés com fornada fresquinha
+- Restaurantes de comida mineira
+- Botecos com petiscos premiados
+
+Tem alguma dica? Mande para a gente no Instagram!</textarea>
+    
+  </div>
+
+
+  <div class="field">
+    <label class="field__label" for="campo-coverImage">Imagem de capa (JPG, PNG ou WebP, até 5 MB)</label>
+      <img class="field__preview" src="../../../../midia/ee31e987-523e-4c99-9c0b-b4d1e4a08095.webp" alt="Capa atual" width="320" height="180">
+    <input class="field__input" id="campo-coverImage" type="file" name="coverImage" accept="image/jpeg,image/png,image/webp">
+    
+      <label class="field--checkbox"><input type="checkbox" name="removeCoverImage" value="sim"> Remover a capa atual</label>
+  </div>
+
+  <fieldset class="field">
+    <legend class="field__label">Situação</legend>
+    <label class="radio"><input type="radio" name="status" value="DRAFT"> Rascunho (não aparece no site)</label>
+    <label class="radio"><input type="radio" name="status" value="PUBLISHED" checked> Publicada</label>
+    
+  </fieldset>
+
+  <div class="form-actions">
+    <button class="button button--primary" type="submit">Salvar</button>
+    <a class="button button--ghost" href="../../index.html">Cancelar</a>
+  </div>
+</form>
+  </div>
+</div>
+  </main>
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <img src="../../../../static/images/logo-white.png" alt="Amo Barreiro" width="200" height="48" loading="lazy">
+      <p class="site-footer__tagline">O futuro do Barreiro se constrói hoje.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Rodapé">
+      <ul>
+        <li><a href="../../../../o-movimento/index.html">O Movimento</a></li>
+        <li><a href="../../../../noticias/index.html">Boas notícias</a></li>
+        <li><a href="../../../../ideias/index.html">Ideias</a></li>
+        <li><a href="../../../../realizacoes/index.html">Realizações</a></li>
+        <li><a href="../../../../fundadores/index.html">Fundadores</a></li>
+        <li><a href="../../../../privacidade/index.html">Privacidade</a></li>
+      </ul>
+    </nav>
+    <div class="site-footer__social">
+      <p>Acompanhe no Instagram</p>
+      <a class="button button--light" href="https://www.instagram.com/amo.barreiro/" rel="noopener noreferrer" target="_blank">@amo.barreiro</a>
+    </div>
+  </div>
+  <p class="site-footer__legal container">© 2026 Amo Barreiro. Um movimento construído por todos, para transformar o Barreiro juntos.</p>
+</footer>
+</body>
+</html>
